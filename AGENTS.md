@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Static single-page case study: no Lovable Cloud, database, auth or AI (user requirement).
+- Recharts is lazy-loaded behind ClientOnly to keep SSR clean.
