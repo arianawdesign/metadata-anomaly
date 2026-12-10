@@ -173,7 +173,7 @@
   --muted: oklch(0.93 0.002 106.4);
   --muted-foreground: oklch(0.53 0.006 106.5); /* #6E6E6B */
   --border: oklch(0.178 0 0);
-  --signal: oklch(0.93 0.23 128); /* #B8FF00 */
+  --signal: oklch(0.686853 0.13965 231.723); /* #00A8E1 · Prime Video blue */
   --signal-foreground: oklch(0.178 0 0);
 }
 html { scroll-behavior: smooth; }
