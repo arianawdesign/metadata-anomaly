@@ -7,4 +7,4 @@
 - [x] Rename the integrity section and eliminate its repeated heading.
 - [x] Optimize and verify the page on mobile.
 - [ ] Create a 1920×1080 downloadable animated case study with moving SQL text; storyboard approved and animation rendering.
-- [ ] Publish the website after verification; blocked because the free plan's single live-project slot is used by Anthozoa. Waiting for the user to unpublish it or upgrade.
+- [x] Publishing: user chose to leave Jericho unpublished for now — Anthozoa keeps the live slot, so the site stays preview-only.
