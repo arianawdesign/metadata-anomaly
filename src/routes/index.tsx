@@ -1,16 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { ClientOnly } from "@tanstack/react-router";
-import gif from "@/assets/gif.gif.asset.json";
-import cover from "@/assets/jericho_cover_photo.png.asset.json";
-import episodes from "@/assets/jericho_episode_list.png.asset.json";
-import imdb from "@/assets/jericho_imdb.png.asset.json";
-import imdbDetails from "@/assets/jericho_imdb_details_page.png.asset.json";
-import search from "@/assets/jericho_prime_search_results.png.asset.json";
-import primeDetails from "@/assets/jericho_prime_video_details_page.png.asset.json";
-import primeTitle from "@/assets/jericho_prime_video_title_page.png.asset.json";
-import webSearch from "@/assets/jericho_web_search.png.asset.json";
-import primeLogo from "@/assets/prime_video_transparent.png.asset.json";
+import gif from "@/assets/gif.gif";
+import cover from "@/assets/jericho_cover_photo.png";
+import episodes from "@/assets/jericho_episode_list.png";
+import imdb from "@/assets/jericho_imdb.png";
+import imdbDetails from "@/assets/jericho_imdb_details_page.png";
+import search from "@/assets/jericho_prime_search_results.png";
+import primeDetails from "@/assets/jericho_prime_video_details_page.png";
+import primeTitle from "@/assets/jericho_prime_video_title_page.png";
+import webSearch from "@/assets/jericho_web_search.png";
+import primeLogo from "@/assets/prime_video_transparent.png";
 
 const AnomalyChart = lazy(() => import("@/components/case/AnomalyChart"));
 
@@ -29,13 +29,13 @@ export const Route = createFileRoute("/")({
 });
 
 const GALLERY = [
-  { id: "EX-01", tag: "Episodes · Anomaly", src: episodes.url, w: 1902, h: 836, title: "Episode 1 dated Jul 10, 2026", cap: "Episodes 2–8 run Jan 13 – Feb 24, 2016. Episode 1 alone jumps ten years ahead." },
-  { id: "EX-02", tag: "Title page", src: primeTitle.url, w: 1915, h: 867, title: "“Top Western” · #3 in western TV shows", cap: "The series header reads 2026, matching Episode 1, not Episodes 2–8." },
-  { id: "EX-03", tag: "Search", src: search.url, w: 1912, h: 846, title: "Search lists Jericho as a 2026 title", cap: "Shown next to the 2006 and 2005 Jerichos as if it were new." },
-  { id: "EX-04", tag: "Details", src: primeDetails.url, w: 1875, h: 695, title: "Prime Video details panel", cap: "Producer ITV, studio Acorn TV, year 2026. 4.5/5 from 100 ratings." },
-  { id: "EX-05", tag: "Source of truth", src: imdb.url, w: 1758, h: 693, title: "IMDb: TV Series · 2016", cap: "8 episodes, 6.9/10. The authoritative year is 2016." },
-  { id: "EX-06", tag: "Source of truth", src: imdbDetails.url, w: 1142, h: 760, title: "IMDb: creator and cast", cap: "Created by Steve Thompson. Same cast as the Prime listing, so same entity." },
-  { id: "EX-07", tag: "Outside check", src: webSearch.url, w: 765, h: 686, title: "Search: “no new 2026 Western titled Jericho”", cap: "Confirms a single 2016 season, cancelled by ITV in April 2016." },
+  { id: "EX-01", tag: "Episodes · Anomaly", src: episodes, w: 1902, h: 836, title: "Episode 1 dated Jul 10, 2026", cap: "Episodes 2–8 run Jan 13 – Feb 24, 2016. Episode 1 alone jumps ten years ahead." },
+  { id: "EX-02", tag: "Title page", src: primeTitle, w: 1915, h: 867, title: "“Top Western” · #3 in western TV shows", cap: "The series header reads 2026, matching Episode 1, not Episodes 2–8." },
+  { id: "EX-03", tag: "Search", src: search, w: 1912, h: 846, title: "Search lists Jericho as a 2026 title", cap: "Shown next to the 2006 and 2005 Jerichos as if it were new." },
+  { id: "EX-04", tag: "Details", src: primeDetails, w: 1875, h: 695, title: "Prime Video details panel", cap: "Producer ITV, studio Acorn TV, year 2026. 4.5/5 from 100 ratings." },
+  { id: "EX-05", tag: "Source of truth", src: imdb, w: 1758, h: 693, title: "IMDb: TV Series · 2016", cap: "8 episodes, 6.9/10. The authoritative year is 2016." },
+  { id: "EX-06", tag: "Source of truth", src: imdbDetails, w: 1142, h: 760, title: "IMDb: creator and cast", cap: "Created by Steve Thompson. Same cast as the Prime listing, so same entity." },
+  { id: "EX-07", tag: "Outside check", src: webSearch, w: 765, h: 686, title: "Search: “no new 2026 Western titled Jericho”", cap: "Confirms a single 2016 season, cancelled by ITV in April 2016." },
 ];
 
 function Reveal({ children, className = "" }: { children: ReactNode; className?: string }) {
@@ -98,7 +98,7 @@ function Index() {
               </a>
             </Reveal>
             <Reveal className="flex items-center justify-center">
-              <img src={gif.url} alt="Animated clip from Jericho" className="h-auto w-full" fetchPriority="high" />
+              <img src={gif} alt="Animated clip from Jericho" className="h-auto w-full" fetchPriority="high" />
             </Reveal>
           </div>
           <dl className="grid grid-cols-2 border-t border-border md:grid-cols-4">
@@ -148,7 +148,7 @@ function Index() {
           <SectionHead n="03" title={<>Screenshots trace the mismatch across <Em>Prime Video and IMDb</Em></>} />
           <div className="grid border-b border-border md:grid-cols-[1fr_2fr]">
             <Reveal className="border-b border-border p-5 sm:p-8 md:border-b-0 md:border-r">
-              <img src={cover.url} alt="Jericho cover featuring Clarke Peters, Jessica Raine and Hans Matheson" width={552} height={497} loading="lazy" className="h-auto w-full border border-border" />
+              <img src={cover} alt="Jericho cover featuring Clarke Peters, Jessica Raine and Hans Matheson" width={552} height={497} loading="lazy" className="h-auto w-full border border-border" />
             </Reveal>
             <Reveal className="p-5 sm:p-8 md:p-10">
               <Label>The series behind the listing</Label>
@@ -186,7 +186,7 @@ function Index() {
           <SectionHead n="04" title={<>Why <Em>catalog integrity</Em> matters</>} />
           <div className="grid md:grid-cols-[1fr_2fr]">
             <Reveal className="flex items-center justify-center p-6 sm:p-10">
-              <img src={primeLogo.url} alt="Prime Video logo" width={576} height={250} loading="lazy" className="h-auto w-full max-w-sm" />
+              <img src={primeLogo} alt="Prime Video logo" width={576} height={250} loading="lazy" className="h-auto w-full max-w-sm" />
             </Reveal>
             <Reveal className="border-t border-border p-5 sm:p-8 md:border-l md:border-t-0 md:p-10">
               <div>
