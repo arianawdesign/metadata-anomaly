@@ -100,8 +100,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Pixelify+Sans:wght@400;600&display=swap" },
       {
         rel: "icon",
-        href: `${import.meta.env.BASE_URL}favicon.ico`,
-        type: "image/x-icon",
+        href: `${import.meta.env.BASE_URL}favicon.png`,
+        type: "image/png",
       },
     ],
   }),
