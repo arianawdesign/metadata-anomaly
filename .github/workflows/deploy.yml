@@ -23,9 +23,9 @@ jobs:
         with:
           node-version: 20
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Build with repo base path
-        run: npx vite build --base=/metadata-anomaly/
+        run: npx vite build --base=/Metadata-Anomaly/
       - name: SPA fallback for refresh/deep links
         run: |
           cp .output/public/_shell.html .output/public/index.html
