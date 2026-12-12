@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Jericho: A Metadata Anomaly" },
+      { title: "Jericho" },
       { name: "description", content: "A case study in streaming release-date metadata." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Jericho: A Metadata Anomaly" },
+      { property: "og:title", content: "Jericho" },
       { property: "og:description", content: "A case study in streaming release-date metadata." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

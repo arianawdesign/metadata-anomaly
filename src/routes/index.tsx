@@ -17,9 +17,9 @@ const AnomalyChart = lazy(() => import("@/components/case/AnomalyChart"));
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Jericho: A Metadata Anomaly — Case Study" },
+      { title: "Jericho — Case Study" },
       { name: "description", content: "How a 2016 series surfaced on Prime Video dated 2026, and how to audit release metadata with SQL." },
-      { property: "og:title", content: "Jericho: A Metadata Anomaly — Case Study" },
+      { property: "og:title", content: "Jericho — Case Study" },
       { property: "og:description", content: "One episode dated 2026, seven dated 2016. A case study in streaming metadata integrity." },
       { property: "og:type", content: "article" },
       { name: "twitter:card", content: "summary_large_image" },
